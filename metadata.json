@@ -1,0 +1,5 @@
+{
+  "name": "The Aroma Espresso Bar Rajpura",
+  "description": "Premium coffee, handcrafted espresso, and fresh healthy meals in the heart of Rajpura. Discover our extensive menu of salads, pizzas, and specialty drinks.",
+  "requestFramePermissions": ["geolocation"]
+}
